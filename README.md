@@ -18,7 +18,7 @@ gpg -d synthesa-decide-starter.tar.gz.gpg | tar xz
 On **Windows**, decrypt `synthesa-decide-starter.tar.gz.gpg` with Gpg4win/Kleopatra (or 7-Zip),
 then extract the resulting `.tar.gz`.
 
-`sha256(synthesa-decide-starter.tar.gz.gpg)` = `15b4fed17ef5a3c207dac88d8f853ea8fdfd99fb312aec5fdae55be676606a48`
+`sha256(synthesa-decide-starter.tar.gz.gpg)` = `731071a3fb6166a74c30941c002fec058291b92402681ac963d65369eccdd037`
 
 ## What's inside
 
